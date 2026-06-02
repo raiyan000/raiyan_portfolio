@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-black text-white antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  @apply bg-cyan-400 text-black;
+}

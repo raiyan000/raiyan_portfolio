@@ -38,6 +38,15 @@ export default function Hero() {
         >
           GitHub
         </a>
+        
+        <a
+          href="https://medium.com/@raiyan-dev"
+          target="_blank"
+          rel="noreferrer"
+          className="rounded-lg border border-gray-600 px-6 py-3 font-medium text-white transition hover:border-cyan-400 hover:text-cyan-300"
+        >
+         Medium Articles
+        </a>
       </div>
     </section>
   )
